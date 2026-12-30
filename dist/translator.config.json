@@ -1,0 +1,12 @@
+{
+  "hoverDelayMs": 550,
+  "hoverEnabled": true,
+  "selectionPillEnabled": true,
+  "rightClickPillEnabled": true,
+  "myMemoryEmail": "",
+  "deepSeekEnabled": false,
+  "deepSeekApiKey": "",
+  "deepSeekBaseUrl": "https://api.deepseek.com",
+  "deepSeekModel": "deepseek-chat",
+  "debug": false
+}

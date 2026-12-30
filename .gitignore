@@ -1,0 +1,16 @@
+# 运行期文件（每台电脑各自生成，不提交）
+dist/translator.cache.json
+dist/translator.log
+translator.cache.json
+translator.log
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 编辑器/系统文件
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini

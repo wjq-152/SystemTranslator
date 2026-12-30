@@ -1,0 +1,7 @@
+The quick brown fox jumps over the lazy dog. This sentence is used for testing hover translation in Notepad.
+
+Artificial intelligence is transforming the way people work, learn, and communicate with each other every day.
+
+这是中文测试，不应触发悬停翻译。
+
+Select this English sentence with the mouse and click the small translate button to see the popup.
